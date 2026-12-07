@@ -1,0 +1,6 @@
+{
+  "name": "Lyrik-Werkstatt · LK Deutsch 12",
+  "description": "Interaktive Lern- und Übungsplattform zu lyrischen Fachbegriffen, Metrik, Stilmitteln und Eichendorffs Gedicht Sehnsucht (Romantik M2).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
